@@ -1,0 +1,22 @@
+p{
+    color:aqua ;
+    background-color: black;
+    font-size: 20px;
+    font-style: italic;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: #adff2f;
+    margin: 10px;
+    border: 2px solid black;
+    float: right;
+    
+}
+.circle{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    position: relative;
+}
